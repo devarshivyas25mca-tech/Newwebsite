@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pandit Dharmendra Navinchandra Vyas | Authentic Vedic Pujas</title>
+  <meta name="description" content="Professional Hindu Panditji with 20+ years of experience offering authentic Vedic Pujas, Homas, and spiritual ceremonies." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --saffron: #f4a300;
+      --gold: #caa14a;
+      --white: #ffffff;
+      --dark: #2b2b2b;
+      --light-bg: #faf8f3;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--white);
+      color: var(--dark);
+      line-height: 1.7;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', serif;
+      color: #3a2a10;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--saffron), var(--gold));
+      color: white;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      display: inline-block;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(0,0,0,0.2);
+    }
+
+    /* ---------- Header ---------- */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.95);
+      border-bottom: 1px solid #eee;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #5a3b00;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-weight: 500;
+      align-items: center;
+    }
+
+    .nav-links a:hover {
+      color: var(--saffron);
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .lang-toggle {
+      display: flex;
+      gap: 8px;
+      margin-left: 10px;
+    }
+
+    .lang-toggle button {
+      background: #f4a300;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+
+    .lang-toggle button.active {
+      background: #caa14a;
+    }
+
+    /* ---------- Hero ---------- */
+
+    .hero {
+      background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+                  url(.//3cf5158d7e2a49c29f1e2d178e726904.jpg) center/cover no-repeat;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      margin-bottom: 28px;
+      color: #4a4a4a;
+    }
+
+    .hero-card {
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+      overflow: hidden;
+    }
+
+    /* ---------- About ---------- */
+
+    .about {
+      background: var(--light-bg);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about p {
+      margin-bottom: 18px;
+      color: #555;
+    }
+
+    .about-img {
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+    }
+
+    /* ---------- Services ---------- */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 16px 36px rgba(0,0,0,0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border-top: 4px solid var(--saffron);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 48px rgba(0,0,0,0.12);
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* ---------- Testimonials ---------- */
+
+    .testimonials {
+      background: linear-gradient(135deg, #fffaf0, #fffdf7);
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .testimonial {
+      background: white;
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 16px 36px rgba(0,0,0,0.08);
+      position: relative;
+    }
+
+    .testimonial::before {
+      content: "“";
+      position: absolute;
+      top: -20px;
+      left: 20px;
+      font-size: 4rem;
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+    }
+
+    .testimonial p {
+      font-style: italic;
+      margin-bottom: 14px;
+      color: #444;
+    }
+
+    .testimonial span {
+      font-weight: 600;
+      color: #7a5200;
+      font-size: 0.9rem;
+    }
+
+    /* ---------- FAQ ---------- */
+
+    .faq {
+      background: var(--light-bg);
+    }
+
+    .faq-item {
+      background: white;
+      border-radius: 16px;
+      margin-bottom: 14px;
+      padding: 18px 22px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+      cursor: pointer;
+    }
+
+    .faq-question {
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      color: #555;
+      font-size: 0.95rem;
+      margin-top: 8px;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+    }
+
+    /* ---------- Contact ---------- */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-info p {
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    form {
+      background: white;
+      padding: 32px;
+      border-radius: 24px;
+      box-shadow: 0 20px 48px rgba(0,0,0,0.1);
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--saffron);
+      box-shadow: 0 0 0 3px rgba(244,163,0,0.15);
+    }
+
+    /* ---------- Footer ---------- */
+
+    footer {
+      background: #2d1f05;
+      color: #f8f5ef;
+      padding: 40px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-bottom: 20px;
+    }
+
+    .footer-grid h4 {
+      color: #ffd88a;
+      margin-bottom: 12px;
+    }
+
+    .footer-grid p, .footer-grid a {
+      font-size: 0.9rem;
+      color: #f0e6c8;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #e6d9b5;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 14px;
+    }
+
+    /* ---------- Responsive ---------- */
+
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 80px 0;
+      }
+
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 64px;
+        right: 20px;
+        background: white;
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px 24px;
+        border-radius: 16px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="container nav">
+      <div class="brand" id="brandText">Shastri Dharmendra Vyas</div>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" id="navHome">Home</a>
+        <a href="#about" id="navAbout">About</a>
+        <a href="#services" id="navServices">Services</a>
+        <a href="#testimonials" id="navTestimonials">Testimonials</a>
+        <a href="#faq" id="navFAQ">FAQ</a>
+        <a href="#contact" id="navContact">Contact</a>
+        <div class="lang-toggle">
+          <button id="btnEn" onclick="setLanguage('en')" class="active">EN</button>
+          <button id="btnGu" onclick="setLanguage('gu')">ગુજરાતી</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">Authentic Vedic Pujas for a Harmonious Life</h1>
+        <p id="heroText">
+          Experience the timeless wisdom of the Vedas through sacred rituals performed with devotion, precision, and spiritual integrity. With over two decades of experience, Shastri Dharmendra Navinchandra Vyas offers authentic ceremonies that bring peace, prosperity, and divine blessings into your life.
+        </p>
+        <a href="#contact" class="btn-primary" id="heroBtn">Book a Puja</a>
+      </div>
+      <div class="hero-card">
+        <img src="IMG_20251208_083445.jpg" alt="Shastri performing Vedic ritual with sacred fire and mantras" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-img">
+        <img src="..//visualstudio/Main Image.jpg" alt="Calm and approachable Hindu Shastri in traditional attire" />
+      </div>
+      <div>
+        <h2 id="aboutTitle">About the Shastri</h2>
+        <p id="aboutP1">
+          Shastri Dharmendra Navinchandra Vyas is a highly respected Hindu priest with over 20 years of experience in conducting traditional Vedic rituals, homas, and samskaras. His ceremonies are rooted in authentic scripture, performed with precision, devotion, and a deep understanding of sacred traditions passed down through generations.
+        </p>
+        <p id="aboutP2">
+          Trained in the Vedas, Upanishads, and classical ritual practices, Shastri brings both scholarly knowledge and spiritual sensitivity to every ceremony. Whether it is a simple household puja or an elaborate yajna, each ritual is conducted with mantras pronounced correctly and procedures followed as prescribed in ancient texts.
+        </p>
+        <p id="aboutP3">
+          Known for his calm demeanor and approachable nature, Shastri creates a peaceful spiritual atmosphere where families feel guided, reassured, and uplifted. His goal is not only to perform rituals but also to help devotees understand their deeper meaning and receive lasting blessings of harmony, prosperity, and well-being.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services Section ===== -->
+  <section id="services">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom: 50px;" id="servicesTitle">Sacred Services & Rituals</h2>
+      <div class="services-grid">
+        <div class="service-card" id="service1"></div>
+        <div class="service-card" id="service2"></div>
+        <div class="service-card" id="service3"></div>
+        <div class="service-card" id="service4"></div>
+        <div class="service-card" id="service5"></div>
+        <div class="service-card" id="service6"></div>
+        <div class="service-card" id="service7"></div>
+        <div class="service-card" id="service8"></div>
+        <div class="service-card" id="service9"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom: 50px;" id="testimonialsTitle">What Devotees Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <p id="test1Text">
+            Shastriji was extremely punctual and performed our Griha Pravesh with complete devotion and proper rituals. We felt a deep sense of peace and positivity in our new home.Excellent platform for spiritual guidance. The astrological consultation helped me understand my life path better. Highly recommend their services.
+          </p>
+          <span id="test1Name">— Joshi Family</span>
+        </div>
+
+        <div class="testimonial">
+          <p id="test2Text">
+            His knowledge of Vedic mantras and calm explanation of every ritual made our wedding ceremony truly meaningful and spiritually uplifting for our entire family.
+          </p>
+          <span id="test2Name">— Rohan & Priya Shah</span>
+        </div>
+
+        <div class="testimonial">
+          <p id="test3Text">
+            Very professional, well-prepared, and deeply traditional. Shastri Dharmendra Vyas conducted our Satyanarayan Puja beautifully and right on time.
+          </p>
+          <span id="test3Name">— Joshi Family</span>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ Section ===== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 style="text-align:center; margin-bottom: 40px;" id="faqTitle">Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <div class="faq-question" id="faqQ1">How do I book a puja or consultation? <span>+</span></div>
+        <div class="faq-answer" id="faqA1">
+          You can book by calling, sending a WhatsApp message, or filling out the contact form below. Shastri will personally confirm the date, time, and ceremony requirements.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" id="faqQ2">Do I need to arrange puja materials? <span>+</span></div>
+        <div class="faq-answer" id="faqA2">
+          Most pujas include an option where Shastri can guide you on required samagri or arrange it on request, ensuring everything is prepared according to tradition.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" id="faqQ3">Do you offer online or home-based services? <span>+</span></div>
+        <div class="faq-answer" id="faqA3">
+          Yes, ceremonies can be performed at your home, temple, or selected venues. Certain consultations and rituals are also available online when required.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 id="contactTitle">Contact & Booking</h2>
+        <p id="contactIntro">
+          For authentic Vedic rituals, spiritual guidance, and sacred ceremonies, please get in touch directly.
+        </p>
+        <p><strong id="labelName">Name:</strong> Shastri Dharmendra Navinchandra Vyas</p>
+        <p><strong id="labelPhone">Phone / WhatsApp:</strong> <a href="tel:9824090426">+91 98240 90426</a></p>
+        <p><strong id="labelEmail">Email:</strong> <a href="mailto:devdharvyas@gmail.com">devdharvyas@gmail.com</a></p>
+        <p id="contactClosing">
+          Serving families with devotion, authenticity, and respect for sacred traditions.
+        </p>
+      </div>
+
+      <form onsubmit="handleSubmit(event)">
+        <h3 style="margin-bottom: 18px;" id="formTitle">Book a Puja</h3>
+        <div class="form-group">
+          <input type="text" name="name" id="formName" placeholder="Your Full Name" required />
+        </div>
+        <div class="form-group">
+          <input type="tel" name="phone" id="formPhone" placeholder="Phone Number" required />
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" id="formEmail" placeholder="Email Address" />
+        </div>
+        <div class="form-group">
+          <select name="service" id="formService" required>
+            <option value="">Select Service</option>
+            <option>Griha Pravesh</option>
+            <option>Wedding Ceremony</option>
+            <option>Namkaran</option>
+            <option>Havan / Homa</option>
+            <option>Kundli Matching</option>
+            <option>Rudra Abhishek</option>
+            <option>Navagraha Homa</option>
+            <option>Vastu Shanti</option>
+            <option>Other Puja / Yajna</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea name="message" id="formMessage" placeholder="Preferred date, location, and any additional details"></textarea>
+        </div>
+        <button type="submit" class="btn-primary" id="formBtn">Submit Request</button>
+        <p id="formStatus" style="margin-top: 12px; font-size: 0.9rem;"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 id="footerBrand">Shastri Dharmendra Vyas</h4>
+          <p id="footerDesc">
+            Authentic Vedic rituals performed with devotion, precision, and spiritual integrity for peace, prosperity, and well-being.
+          </p>
+        </div>
+        <div>
+          <h4 id="footerContactTitle">Contact</h4>
+          <p id="footerPhone">Phone: +91 98240 90426</p>
+          <p id="footerEmail">Email: devdharvyas@gmail.com</p>
+        </div>
+        <div>
+          <h4 id="footerServicesTitle">Services</h4>
+          <p id="footerService1">Griha Pravesh</p>
+          <p id="footerService2">Wedding Ceremonies</p>
+          <p id="footerService3">Homas & Yajnas</p>
+          <p id="footerService4">Kundli Consultation</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © <span id="year"></span> <span id="footerRights">Shastri Dharmendra Navinchandra Vyas. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Scripts ===== -->
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    // FAQ Accordion
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+    });
+
+    // Contact Form (demo handler)
+    function handleSubmit(e) {
+      e.preventDefault();
+      const status = document.getElementById('formStatus');
+      status.textContent = currentLang === 'gu'
+        ? "આભાર. તમારી વિનંતી પ્રાપ્ત થઈ છે. અમે જલ્દી સંપર્ક કરીશું."
+        : "Thank you. Your request has been received. We will contact you shortly.";
+      status.style.color = "green";
+      e.target.reset();
+    }
+
+    // Footer Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ===== Language Content =====
+    let currentLang = 'en';
+
+    const translations = {
+      en: {
+        navHome: "Home",
+        navAbout: "About",
+        navServices: "Services",
+        navTestimonials: "Testimonials",
+        navFAQ: "FAQ",
+        navContact: "Contact",
+
+        heroTitle: "Authentic Vedic Pujas for a Harmonious Life",
+        heroText: "Experience the timeless wisdom of the Vedas through sacred rituals performed with devotion, precision, and spiritual integrity. With over two decades of experience, Pandit Dharmendra Navinchandra Vyas offers authentic ceremonies that bring peace, prosperity, and divine blessings into your life.",
+        heroBtn: "Book a Puja",
+
+        aboutTitle: "About the Pandit",
+        aboutP1: "Pandit Dharmendra Navinchandra Vyas is a highly respected Hindu priest with over 20 years of experience in conducting traditional Vedic rituals, homas, and samskaras. His ceremonies are rooted in authentic scripture, performed with precision, devotion, and a deep understanding of sacred traditions passed down through generations.",
+        aboutP2: "Trained in the Vedas, Upanishads, and classical ritual practices, Panditji brings both scholarly knowledge and spiritual sensitivity to every ceremony. Whether it is a simple household puja or an elaborate yajna, each ritual is conducted with mantras pronounced correctly and procedures followed as prescribed in ancient texts.",
+        aboutP3: "Known for his calm demeanor and approachable nature, Panditji creates a peaceful spiritual atmosphere where families feel guided, reassured, and uplifted. His goal is not only to perform rituals but also to help devotees understand their deeper meaning and receive lasting blessings of harmony, prosperity, and well-being.",
+
+        servicesTitle: "Sacred Services & Rituals",
+        service1: "<h3>Griha Pravesh Puja</h3><p>A sacred house-warming ritual that purifies the new home and invites divine energies of peace, health, and prosperity. This puja removes negative influences and establishes spiritual harmony for joyful living.</p>",
+        service2: "<h3>Vivah (Wedding) Ceremony</h3><p>A traditional Vedic wedding performed with proper mantras and rituals, uniting two souls in dharma, love, and lifelong partnership. The ceremony blesses the couple with harmony, commitment, and divine grace.</p>",
+        service3: "<h3>Namkaran Sanskar</h3><p>The sacred naming ceremony that blesses a newborn with positive vibrations, good health, and spiritual protection, marking their formal introduction into family and society.</p>",
+        service4: "<h3>Havan / Homa</h3><p>A powerful fire ritual that purifies the environment, calms the mind, and invokes divine blessings through sacred mantras and offerings, bringing clarity, peace, and spiritual upliftment.</p>",
+        service5: "<h3>Kundli Matching & Consultation</h3><p>Detailed horoscope analysis and matchmaking based on Vedic astrology to ensure compatibility, marital harmony, and long-term happiness in relationships and life decisions.</p>",
+        service6: "<h3>Rudra Abhishek</h3><p>A sacred offering to Lord Shiva for peace of mind, removal of obstacles, health, and spiritual growth. This powerful ritual invokes divine compassion and inner transformation.</p>",
+        service7: "<h3>Navagraha Homa</h3><p>A Vedic fire ritual to balance planetary influences, reduce doshas, and invite stability, success, and prosperity into personal and professional life.</p>",
+        service8: "<h3>Vastu Shanti Puja</h3><p>A corrective ritual to remove Vastu doshas and harmonize energies within a home or workplace, promoting peace, well-being, and positive growth.</p>",
+        service9: "<h3>Spiritual Yajnas & Special Pujas</h3><p>Includes Satyanarayan Katha, Ganesh Puja, Shiv Puja, Mahamrityunjaya Homa, and other sacred yajnas performed for peace, protection, prosperity, and divine blessings.</p>",
+
+        testimonialsTitle: "What Devotees Say",
+        test1Text: "Panditji was extremely punctual and performed our Griha Pravesh with complete devotion and proper rituals. We felt a deep sense of peace and positivity in our new home.",
+        test1Name: "— Mehta Family",
+        test2Text: "His knowledge of Vedic mantras and calm explanation of every ritual made our wedding ceremony truly meaningful and spiritually uplifting for our entire family.",
+        test2Name: "— Rohan & Priya Shah",
+        test3Text: "Very professional, well-prepared, and deeply traditional. Pandit Dharmendra Vyas conducted our Satyanarayan Puja beautifully and right on time.",
+        test3Name: "— Patel Family",
+
+        faqTitle: "Frequently Asked Questions",
+        faqQ1: "How do I book a puja or consultation?",
+        faqA1: "You can book by calling, sending a WhatsApp message, or filling out the contact form below. Panditji will personally confirm the date, time, and ceremony requirements.",
+        faqQ2: "Do I need to arrange puja materials?",
+        faqA2: "Most pujas include an option where Panditji can guide you on required samagri or arrange it on request, ensuring everything is prepared according to tradition.",
+        faqQ3: "Do you offer online or home-based services?",
+        faqA3: "Yes, ceremonies can be performed at your home, temple, or selected venues. Certain consultations and rituals are also available online when required.",
+
+        contactTitle: "Contact & Booking",
+        contactIntro: "For authentic Vedic rituals, spiritual guidance, and sacred ceremonies, please get in touch directly.",
+        labelName: "Name:",
+        labelPhone: "Phone / WhatsApp:",
+        labelEmail: "Email:",
+        contactClosing: "Serving families with devotion, authenticity, and respect for sacred traditions.",
+
+        formTitle: "Book a Puja",
+        formName: "Your Full Name",
+        formPhone: "Phone Number",
+        formEmail: "Email Address",
+        formServiceDefault: "Select Service",
+        formMessage: "Preferred date, location, and any additional details",
+        formBtn: "Submit Request",
+
+        footerBrand: "Shastri Dharmendra Vyas",
+        footerDesc: "Authentic Vedic rituals performed with devotion, precision, and spiritual integrity for peace, prosperity, and well-being.",
+        footerContactTitle: "Contact",
+        footerServicesTitle: "Services",
+        footerService1: "Griha Pravesh",
+        footerService2: "Wedding Ceremonies",
+        footerService3: "Homas & Yajnas",
+        footerService4: "Kundli Consultation",
+        footerRights: "Pandit Dharmendra Navinchandra Vyas. All Rights Reserved."
+      },
+
+      gu: {
+        navHome: "મુખપૃષ્ઠ",
+        navAbout: "વિશે",
+        navServices: "સેવાઓ",
+        navTestimonials: "અનુભવો",
+        navFAQ: "પ્રશ્નોત્તરી",
+        navContact: "સંપર્ક",
+
+        heroTitle: "શાંતિ, સમૃદ્ધિ અને દિવ્ય આશીર્વાદ માટે વૈદિક પૂજાઓ",
+        heroText: "ભક્તિ, શાસ્ત્રોક્તતા અને આધ્યાત્મિક શુદ્ધતા સાથે કરવામાં આવતી વૈદિક વિધિઓ દ્વારા વેદોના શાશ્વત જ્ઞાનનો અનુભવ કરો. ૨૦ વર્ષથી વધુ અનુભવ સાથે પંડિત ધર્મેન્દ્ર નવઇનચંદ્ર વ્યાસ આપના જીવનમાં શાંતિ, સમૃદ્ધિ અને દિવ્ય આશીર્વાદ લાવતી પૂજાઓ કરે છે.",
+        heroBtn: "પૂજા બુક કરો",
+
+        aboutTitle: "પંડિતજી વિશે",
+        aboutP1: "પંડિત ધર્મેન્દ્ર નવઇનચંદ્ર વ્યાસ એક પ્રતિષ્ઠિત હિંદુ પુરોહિત છે જેમને વૈદિક પૂજાઓ, હોમ અને સંસ્કારો કરાવવામાં ૨૦ વર્ષથી વધુનો અનુભવ છે. તેમની વિધિઓ શાસ્ત્રોક્તતા, ભક્તિ અને પેઢીથી પેઢી સુધી ચાલતી પરંપરાઓ પર આધારિત હોય છે.",
+        aboutP2: "વેદ, ઉપનિષદ અને પરંપરાગત વિધિ વિધાનોમાં તાલીમપ્રાપ્ત પંડિતજી દરેક પૂજામાં વિદ્વત્તા અને આધ્યાત્મિક સંવેદનશીલતા લાવે છે. સરળ ગૃહપૂજા હોય કે વિશાળ યજ્ઞ — દરેક વિધિ સાચા મંત્રોચ્ચાર અને શાસ્ત્રોક્ત નિયમો મુજબ કરવામાં આવે છે.",
+        aboutP3: "શાંત સ્વભાવ અને સહજ વ્યવહાર માટે જાણીતા પંડિતજી પરિવારને માર્ગદર્શન અને આત્મવિશ્વાસ આપે છે. તેમનો હેતુ માત્ર પૂજા કરાવવાનો નહીં પરંતુ ભક્તોને તેની ઊંડી આધ્યાત્મિક અર્થ સમજાવી જીવનમાં શાંતિ અને સમૃદ્ધિના આશીર્વાદ પ્રાપ્ત કરાવવાનો છે.",
+
+        servicesTitle: "પવિત્ર સેવાઓ અને વિધિઓ",
+        service1: "<h3>ગૃહ પ્રવેશ પૂજા</h3><p>નવા ઘરની શુદ્ધિ, નકારાત્મક ઊર્જા નિવારણ અને શાંતિ, આરોગ્ય તથા સમૃદ્ધિ માટે કરવામાં આવતી પવિત્ર વિધિ.</p>",
+        service2: "<h3>વિવાહ સંસ્કાર</h3><p>શાસ્ત્રોક્ત મંત્રો અને પરંપરાગત વિધિઓ સાથે કરવામાં આવતી વૈદિક લગ્નવિધિ જે દંપતીને ધર્મ, પ્રેમ અને જીવનભરની સાથ માટે આશીર્વાદ આપે છે.</p>",
+        service3: "<h3>નામકરણ સંસ્કાર</h3><p>શિશુના સ્વાસ્થ્ય, શુભ ભવિષ્ય અને આધ્યાત્મિક સુરક્ષા માટે કરવામાં આવતી પવિત્ર નામકરણ વિધિ.</p>",
+        service4: "<h3>હવન / હોમ</h3><p>પર્યાવરણ શુદ્ધ કરવા, મનને શાંત કરવા અને દિવ્ય આશીર્વાદ પ્રાપ્ત કરવા માટે કરવામાં આવતી અગ્નિ વિધિ.</p>",
+        service5: "<h3>કુંડળી મિલાન અને પરામર્શ</h3><p>વૈદિક જ્યોતિષ આધારે લગ્ન સુસંગતતા, જીવન નિર્ણયો અને સુખદ ભવિષ્ય માટે ચોક્કસ માર્ગદર્શન.</p>",
+        service6: "<h3>રુદ્રાભિષેક</h3><p>ભગવાન શિવની પવિત્ર આરાધના જે આરોગ્ય, માનસિક શાંતિ, વિઘ્ન નિવારણ અને આધ્યાત્મિક વિકાસ માટે કરવામાં આવે છે.</p>",
+        service7: "<h3>નવગ્રહ હોમ</h3><p>નવગ્રહોના પ્રભાવ સંતુલિત કરવા અને જીવનમાં સ્થિરતા, સફળતા તથા સમૃદ્ધિ લાવવા માટેની વૈદિક વિધિ.</p>",
+        service8: "<h3>વાસ્તુ શાંતિ પૂજા</h3><p>ઘર અથવા કાર્યસ્થળમાં વાસ્તુ દોષ નિવારણ અને શુભ ઊર્જા સ્થાપિત કરવા માટેની પવિત્ર વિધિ.</p>",
+        service9: "<h3>વિશેષ યજ્ઞો અને પૂજાઓ</h3><p>સત્યનારાયણ કથા, ગણેશ પૂજા, શિવ પૂજા, મહામૃત્યુંજય હોમ અને અન્ય યજ્ઞો જે શાંતિ, સુરક્ષા અને સમૃદ્ધિ માટે કરવામાં આવે છે.</p>",
+
+        testimonialsTitle: "ભક્તોના અનુભવો",
+        test1Text: "પંડિતજીએ સમયસર આવીને સંપૂર્ણ ભક્તિ અને શાસ્ત્રોક્ત રીતે અમારી ગૃહ પ્રવેશ પૂજા કરી. નવા ઘરમાં ખૂબ શાંતિ અને સકારાત્મકતા અનુભવી.",
+        test1Name: "— મહેતા પરિવાર",
+        test2Text: "મંત્રોનું તેમનું ઊંડું જ્ઞાન અને દરેક વિધિની શાંતિપૂર્વક સમજાવટથી અમારી લગ્નવિધિ ખૂબ જ અર્થપૂર્ણ અને આધ્યાત્મિક બની.",
+        test2Name: "— રોહન અને પ્રિયા શાહ",
+        test3Text: "ખૂબ વ્યવસાયિક, સારી તૈયારીવાળા અને પરંપરાગત. પંડિત ધર્મેન્દ્ર વ્યાસે અમારી સત્યનારાયણ પૂજા ખૂબ સુંદર રીતે કરી.",
+        test3Name: "— પટેલ પરિવાર",
+
+        faqTitle: "વારંવાર પૂછાતા પ્રશ્નો",
+        faqQ1: "પૂજા અથવા પરામર્શ કેવી રીતે બુક કરવો?",
+        faqA1: "તમે ફોન, વોટ્સએપ અથવા નીચેના ફોર્મ દ્વારા બુક કરી શકો છો. પંડિતજી જાતે તારીખ, સમય અને વિધિની વિગતો પુષ્ટિ કરશે.",
+        faqQ2: "શું પૂજાની સામગ્રી અમે લાવવાની રહેશે?",
+        faqA2: "ઘણી પૂજાઓમાં પંડિતજી સામગ્રી અંગે માર્ગદર્શન આપે છે અથવા વિનંતી મુજબ વ્યવસ્થા પણ કરી આપે છે.",
+        faqQ3: "શું તમે ઑનલાઇન અથવા ઘરે પૂજા કરો છો?",
+        faqA3: "હા, પૂજાઓ તમારા ઘરે, મંદિરમાં અથવા પસંદગીના સ્થળે કરી શકાય છે. કેટલીક પરામર્શ સેવાઓ ઑનલાઇન પણ ઉપલબ્ધ છે.",
+
+        contactTitle: "સંપર્ક અને બુકિંગ",
+        contactIntro: "પ્રામાણિક વૈદિક પૂજાઓ, આધ્યાત્મિક માર્ગદર્શન અને પવિત્ર વિધિઓ માટે સીધો સંપર્ક કરો.",
+        labelName: "નામ:",
+        labelPhone: "ફોન / વોટ્સએપ:",
+        labelEmail: "ઈમેલ:",
+        contactClosing: "ભક્તિ, પ્રામાણિકતા અને પરંપરાગત મૂલ્યો સાથે પરિવારની સેવા.",
+
+        formTitle: "પૂજા બુક કરો",
+        formName: "તમારું પૂરું નામ",
+        formPhone: "ફોન નંબર",
+        formEmail: "ઈમેલ સરનામું",
+        formServiceDefault: "સેવા પસંદ કરો",
+        formMessage: "પસંદગીની તારીખ, સ્થળ અને અન્ય વિગતો લખો",
+        formBtn: "વિનંતી મોકલો",
+
+        footerBrand: "પંડિત ધર્મેન્દ્ર વ્યાસ",
+        footerDesc: "શાંતિ, સમૃદ્ધિ અને કલ્યાણ માટે ભક્તિ અને શાસ્ત્રોક્તતા સાથે કરવામાં આવતી વૈદિક પૂજાઓ.",
+        footerContactTitle: "સંપર્ક",
+        footerServicesTitle: "સેવાઓ",
+        footerService1: "ગૃહ પ્રવેશ",
+        footerService2: "લગ્ન વિધિ",
+        footerService3: "હોમ અને યજ્ઞ",
+        footerService4: "કુંડળી પરામર્શ",
+        footerRights: "પંડિત ધર્મેન્દ્ર નવઇનચંદ્ર વ્યાસ. સર્વ હક્કો સુરક્ષિત."
+      }
+    };
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const t = translations[lang];
+
+      // Nav
+      navHome.textContent = t.navHome;
+      navAbout.textContent = t.navAbout;
+      navServices.textContent = t.navServices;
+      navTestimonials.textContent = t.navTestimonials;
+      navFAQ.textContent = t.navFAQ;
+      navContact.textContent = t.navContact;
+
+      // Hero
+      heroTitle.textContent = t.heroTitle;
+      heroText.textContent = t.heroText;
+      heroBtn.textContent = t.heroBtn;
+
+      // About
+      aboutTitle.textContent = t.aboutTitle;
+      aboutP1.textContent = t.aboutP1;
+      aboutP2.textContent = t.aboutP2;
+      aboutP3.textContent = t.aboutP3;
+
+      // Services
+      servicesTitle.textContent = t.servicesTitle;
+      service1.innerHTML = t.service1;
+      service2.innerHTML = t.service2;
+      service3.innerHTML = t.service3;
+      service4.innerHTML = t.service4;
+      service5.innerHTML = t.service5;
+      service6.innerHTML = t.service6;
+      service7.innerHTML = t.service7;
+      service8.innerHTML = t.service8;
+      service9.innerHTML = t.service9;
+
+      // Testimonials
+      testimonialsTitle.textContent = t.testimonialsTitle;
+      test1Text.textContent = t.test1Text;
+      test1Name.textContent = t.test1Name;
+      test2Text.textContent = t.test2Text;
+      test2Name.textContent = t.test2Name;
+      test3Text.textContent = t.test3Text;
+      test3Name.textContent = t.test3Name;
+
+      // FAQ
+      faqTitle.textContent = t.faqTitle;
+      faqQ1.textContent = t.faqQ1 + " ";
+      faqA1.textContent = t.faqA1;
+      faqQ2.textContent = t.faqQ2 + " ";
+      faqA2.textContent = t.faqA2;
+      faqQ3.textContent = t.faqQ3 + " ";
+      faqA3.textContent = t.faqA3;
+
+      // Contact
+      contactTitle.textContent = t.contactTitle;
+      contactIntro.textContent = t.contactIntro;
+      labelName.textContent = t.labelName;
+      labelPhone.textContent = t.labelPhone;
+      labelEmail.textContent = t.labelEmail;
+      contactClosing.textContent = t.contactClosing;
+
+      // Form
+      formTitle.textContent = t.formTitle;
+      formName.placeholder = t.formName;
+      formPhone.placeholder = t.formPhone;
+      formEmail.placeholder = t.formEmail;
+      formService.options[0].text = t.formServiceDefault;
+      formMessage.placeholder = t.formMessage;
+      formBtn.textContent = t.formBtn;
+
+      // Footer
+      footerBrand.textContent = t.footerBrand;
+      footerDesc.textContent = t.footerDesc;
+      footerContactTitle.textContent = t.footerContactTitle;
+      footerServicesTitle.textContent = t.footerServicesTitle;
+      footerService1.textContent = t.footerService1;
+      footerService2.textContent = t.footerService2;
+      footerService3.textContent = t.footerService3;
+      footerService4.textContent = t.footerService4;
+      footerRights.textContent = t.footerRights;
+
+      // Buttons active state
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+      document.getElementById('btnGu').classList.toggle('active', lang === 'gu');
+    }
+
+    // Init English
+    setLanguage('en');
+  </script>
+
+</body>
+</html>
